@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>register form</title>
+</head>
+<body>
+    <h1>Assignment</h1>
+    <h2>Welcome to My Register Form</h2>
+    <form >
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="enter the name" name="name">
+        <br> <br>
+        <label for="email">Email:</label>
+        <input type="text" id="email" placeholder="enter the email" name="email">
+        <br><br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender" value="male" > <label for="male">Male</label>    
+        <input type="radio" name="gender" value="female">  <label for="female">Female</label>
+        <br><br>
+        <label for="ph number">number:</label>
+        <input type ="text" name="ph number" placeholder="MAX 10 digits" maxlength="10">
+        <br><br>
+        <label for="address">Address:</label>
+        <textarea name="text" placeholder="enter the address"></textarea>
+        <br><br>
+        <label for="country">Country:</label>
+        <select name="country" >
+            <option value="" disabled selected>Select a country</option>
+            <option value="India">India</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+        </select>
+        <label for="state">State:</label>
+        <select name="state">
+            <option value="" disabled selected>Select a state</option>
+            <option value="kerala">State 1</option>
+            <option value="tami">State 2</option>
+        </select>
+        <br><br>
+        <label for="skills">Skills:</label>
+        <input type="checkbox" name="checkbox1" value="html"> <label for="html">HTML</label>
+        <input type="checkbox" name="checkbox2" value="css"> <label for="css">CSS</label>
+        <input type="checkbox" name="checkbox3" value="javascript"> <label for="javascript">JavaScript</label>
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" placeholder="enter the password" maxlength="8" pattern="^(?=.*[a-zA-Z])(?=.*[0-9])(?=.*[!@#$%^&*()-+])">
+        <br><br>
+        <label for="confirm password">Confirm Password:</label>
+        <input type="password" name="confirm password" placeholder="confirm the password" maxlength="8" pattern="^(?=.*[a-zA-Z])(?=.*[0-9])(?=.*[!@#$%^&*()-+])">
+        <br><br>
+       <label for="file">Upload your profile picture:</label>
+        <input type="file" name="file"> 
+        <br><br>
+        <button type="submit">Submit</button>   
+    </form>
+
+    
+</body>
+</html>
